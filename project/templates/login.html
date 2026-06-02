@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | LifeSync</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+    <link rel="stylesheet" href="/static/login.css">
+</head>
+<body class="auth-page">
+    <a href="/" class="back-link">Voltar</a>
+
+    <main class="auth-shell">
+        <section class="auth-card">
+            <p class="eyebrow">Bem-vindo de volta</p>
+            <h1>Entrar no LifeSync</h1>
+            <p class="auth-subtitle">Acesse seu dashboard de tarefas, habitos e progresso pessoal.</p>
+
+            <form id="loginForm" class="auth-form">
+                <label>
+                    <span>Username</span>
+                    <input type="text" id="username" autocomplete="username" required>
+                </label>
+                <label>
+                    <span>Senha</span>
+                    <input type="password" id="password" autocomplete="current-password" required>
+                </label>
+
+                <button type="submit" class="button primary full" id="loginBtn">Entrar</button>
+                <div class="form-message" id="message"></div>
+            </form>
+
+            <p class="auth-footer">
+                Ainda nao tem conta?
+                <a href="/register">Criar cadastro</a>
+            </p>
+        </section>
+    </main>
+
+    <script src="/static/login.js"></script>
+</body>
+</html>

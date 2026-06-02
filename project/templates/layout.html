@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}LifeSync{% endblock %}</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="/">LifeSync</a>
+
+        <nav class="nav-links" aria-label="Navegacao principal">
+            {% if session.get("user_id") %}
+                <a href="/dashboard" class="{% if request.path == '/dashboard' %}active{% endif %}">Dashboard</a>
+                <a href="/analytics" class="{% if request.path == '/analytics' %}active{% endif %}">Analytics</a>
+                <a href="/profile" class="{% if request.path == '/profile' %}active{% endif %}">Perfil</a>
+                <a href="/logout">Sair</a>
+            {% else %}
+                <a href="/" class="{% if request.path == '/' %}active{% endif %}">Inicio</a>
+                <a href="/login">Login</a>
+                <a class="nav-cta" href="/register">Cadastro</a>
+            {% endif %}
+            <button class="theme-button" id="theme-toggle" type="button" aria-label="Alternar tema">◐</button>
+        </nav>
+    </header>
+
+    <main class="page-shell {% block main_class %}{% endblock %}">
+        {% block body %}{% endblock %}
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js" defer></script>
+    <script src="/static/script.js" defer></script>
+</body>
+</html>

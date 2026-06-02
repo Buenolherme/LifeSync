@@ -1,0 +1,56 @@
+{% extends "layout.html" %}
+
+{% block title %}Perfil | LifeSync{% endblock %}
+
+{% block body %}
+<section class="page-heading">
+    <div>
+        <p class="eyebrow">Conta</p>
+        <h1>Perfil do usuario</h1>
+    </div>
+    <a class="button secondary" href="/dashboard">Voltar ao dashboard</a>
+</section>
+
+<section class="profile-grid">
+    <div class="panel">
+        <div class="panel-header">
+            <div>
+                <p class="eyebrow">Dados pessoais</p>
+                <h2>Informacoes da conta</h2>
+            </div>
+        </div>
+
+        <form class="profile-form" id="profileForm">
+            <label>
+                <span>Username</span>
+                <input id="profileUsername" type="text" minlength="3" maxlength="30" required>
+            </label>
+            <label>
+                <span>Email</span>
+                <input id="profileEmail" type="email" placeholder="opcional">
+            </label>
+            <button class="button primary" type="submit">Salvar perfil</button>
+            <p class="form-message" id="profileMessage"></p>
+        </form>
+    </div>
+
+    <div class="profile-stats">
+        <article class="metric-card">
+            <span>Total de tarefas</span>
+            <strong id="profileTotalTasks">0</strong>
+        </article>
+        <article class="metric-card">
+            <span>Tarefas concluidas</span>
+            <strong id="profileCompletedTasks">0</strong>
+        </article>
+        <article class="metric-card">
+            <span>Habitos ativos</span>
+            <strong id="profileActiveHabits">0</strong>
+        </article>
+        <article class="metric-card accent">
+            <span>Melhor streak</span>
+            <strong><span id="profileBestStreak">0</span> dias</strong>
+        </article>
+    </div>
+</section>
+{% endblock %}

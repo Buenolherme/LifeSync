@@ -1,0 +1,98 @@
+{% extends "layout.html" %}
+
+{% block title %}LifeSync | Produtividade pessoal{% endblock %}
+{% block main_class %}landing-shell{% endblock %}
+
+{% block body %}
+<section class="hero-section">
+    <div class="hero-copy">
+        <p class="eyebrow">Produtividade, habitos e progresso pessoal</p>
+        <h1>LifeSync</h1>
+        <p class="hero-lead">
+            Organize tarefas, acompanhe habitos diarios e veja sua evolucao em um painel simples,
+            moderno e feito para manter consistencia.
+        </p>
+        <div class="hero-actions">
+            <a class="button primary" href="/register">Criar conta</a>
+            <a class="button secondary" href="/login">Entrar</a>
+        </div>
+    </div>
+
+    <div class="dashboard-preview" aria-label="Preview do dashboard LifeSync">
+        <div class="preview-header">
+            <span>Hoje</span>
+            <strong>78%</strong>
+        </div>
+        <div class="preview-grid">
+            <div>
+                <small>Pendentes</small>
+                <strong>4</strong>
+            </div>
+            <div>
+                <small>Concluidas</small>
+                <strong>12</strong>
+            </div>
+            <div>
+                <small>Streak</small>
+                <strong>9 dias</strong>
+            </div>
+        </div>
+        <div class="preview-list">
+            <span class="preview-item done">Revisar CS50</span>
+            <span class="preview-item high">Entregar projeto</span>
+            <span class="preview-item">Ler 20 minutos</span>
+        </div>
+        <div class="preview-bars">
+            <span style="height: 42%"></span>
+            <span style="height: 62%"></span>
+            <span style="height: 54%"></span>
+            <span style="height: 82%"></span>
+            <span style="height: 70%"></span>
+            <span style="height: 90%"></span>
+            <span style="height: 76%"></span>
+        </div>
+    </div>
+</section>
+
+<section class="section-block">
+    <div class="section-heading">
+        <p class="eyebrow">Recursos principais</p>
+        <h2>Um sistema leve para cuidar do dia a dia</h2>
+    </div>
+
+    <div class="feature-grid">
+        <article class="feature-card">
+            <span class="feature-icon">01</span>
+            <h3>Tarefas inteligentes</h3>
+            <p>Crie, filtre, priorize e acompanhe tarefas com data limite e destaque para atrasos.</p>
+        </article>
+        <article class="feature-card">
+            <span class="feature-icon">02</span>
+            <h3>Habitos diarios</h3>
+            <p>Registre habitos importantes, marque o dia como concluido e visualize a semana.</p>
+        </article>
+        <article class="feature-card">
+            <span class="feature-icon">03</span>
+            <h3>Streaks</h3>
+            <p>Acompanhe sequencias atuais e melhores marcas para manter constancia.</p>
+        </article>
+        <article class="feature-card">
+            <span class="feature-icon">04</span>
+            <h3>Analytics pessoal</h3>
+            <p>Veja progresso semanal, percentual de conclusao e indicadores de produtividade.</p>
+        </article>
+    </div>
+</section>
+
+<section class="why-section">
+    <div>
+        <p class="eyebrow">Por que usar o LifeSync?</p>
+        <h2>Menos dispersao, mais clareza.</h2>
+    </div>
+    <div class="why-list">
+        <p>Reune tarefas, habitos e metricas em uma unica experiencia.</p>
+        <p>Ajuda a visualizar progresso sem transformar produtividade em complicacao.</p>
+        <p>Foi construido com Flask, SQLite e JavaScript puro, ideal para demonstrar fundamentos full-stack.</p>
+    </div>
+</section>
+{% endblock %}

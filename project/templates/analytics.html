@@ -1,0 +1,54 @@
+{% extends "layout.html" %}
+
+{% block title %}Analytics | LifeSync{% endblock %}
+
+{% block body %}
+<section class="page-heading">
+    <div>
+        <p class="eyebrow">Analytics pessoal</p>
+        <h1>Seu progresso em numeros</h1>
+    </div>
+    <a class="button secondary" href="/dashboard">Voltar ao dashboard</a>
+</section>
+
+<section class="metric-grid analytics-metrics">
+    <article class="metric-card">
+        <span>Conclusao de tarefas</span>
+        <strong><span id="analyticsPercent">0</span>%</strong>
+    </article>
+    <article class="metric-card">
+        <span>Habitos na semana</span>
+        <strong id="analyticsHabitsWeek">0</strong>
+    </article>
+    <article class="metric-card">
+        <span>Tarefas na semana</span>
+        <strong id="analyticsTasksWeek">0</strong>
+    </article>
+    <article class="metric-card accent">
+        <span>Melhor streak</span>
+        <strong><span id="analyticsBestStreak">0</span> dias</strong>
+    </article>
+</section>
+
+<section class="analytics-grid">
+    <div class="panel">
+        <div class="panel-header">
+            <div>
+                <p class="eyebrow">Progresso semanal</p>
+                <h2>Tarefas e habitos concluidos</h2>
+            </div>
+        </div>
+        <canvas id="weeklyProgressChart" height="220"></canvas>
+    </div>
+
+    <div class="panel">
+        <div class="panel-header">
+            <div>
+                <p class="eyebrow">Tarefas</p>
+                <h2>Concluidas vs pendentes</h2>
+            </div>
+        </div>
+        <canvas id="completionChart" height="220"></canvas>
+    </div>
+</section>
+{% endblock %}

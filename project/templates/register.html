@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro | LifeSync</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+    <link rel="stylesheet" href="/static/login.css">
+</head>
+<body class="auth-page">
+    <a href="/" class="back-link">Voltar</a>
+
+    <main class="auth-shell">
+        <section class="auth-card">
+            <p class="eyebrow">Comece hoje</p>
+            <h1>Criar conta</h1>
+            <p class="auth-subtitle">Configure seu espaco de tarefas, habitos e analytics em poucos segundos.</p>
+
+            <form id="registerForm" class="auth-form">
+                <label>
+                    <span>Username</span>
+                    <input type="text" id="username" name="username" minlength="3" maxlength="30" autocomplete="username" required>
+                </label>
+                <label>
+                    <span>Email</span>
+                    <input type="email" id="email" name="email" autocomplete="email" placeholder="opcional">
+                </label>
+                <label>
+                    <span>Senha</span>
+                    <input type="password" id="password" name="password" minlength="6" autocomplete="new-password" required>
+                </label>
+
+                <button type="submit" class="button primary full" id="registerBtn">Criar conta</button>
+                <div class="form-message" id="message"></div>
+            </form>
+
+            <p class="auth-footer">
+                Ja tem conta?
+                <a href="/login">Entrar</a>
+            </p>
+        </section>
+    </main>
+
+    <script src="/static/register.js"></script>
+</body>
+</html>
